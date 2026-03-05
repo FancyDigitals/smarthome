@@ -99,7 +99,7 @@ export default function ContactSection() {
             </form>
 
           </div>
-
+          <p>Designed and Developed by <a href="https://www.fancydigitals.com.ng" target="_blank" rel="noopener noreferrer">Fancy Digitals</a></p>
         </div>
 
       </div>
